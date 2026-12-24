@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5-coder:7b",
+  "milestone": "faz3_core_kernel",
+  "tasks": [
+    {
+      "name": "kernel_serial_rs",
+      "output": "src\\kernel\\serial.rs",
+      "ok": true,
+      "bytes": 1088,
+      "lines": 44,
+      "elapsed_sec": 8.43
+    },
+    {
+      "name": "kernel_cpu_rs",
+      "output": "src\\kernel\\cpu.rs",
+      "ok": true,
+      "bytes": 879,
+      "lines": 41,
+      "elapsed_sec": 4.63
+    }
+  ]
+}

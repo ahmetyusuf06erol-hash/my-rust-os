@@ -1,0 +1,3 @@
+const RIM_TYPEMOUSE: u32 = 0;
+const RIM_TYPEKEYBOARD: u32 = 1;
+const RIM_TYPEHID: u32 = 2;

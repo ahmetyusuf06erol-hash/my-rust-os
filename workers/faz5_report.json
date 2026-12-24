@@ -1,0 +1,87 @@
+{
+  "model": "qwen2.5-coder:7b",
+  "milestone": "faz5_10module_nt_sprint",
+  "tasks": [
+    {
+      "name": "nt_peb",
+      "output": "src\\kernel\\nt_peb.rs",
+      "ok": true,
+      "bytes": 773,
+      "lines": 41,
+      "elapsed_sec": 6.19
+    },
+    {
+      "name": "nt_handle",
+      "output": "src\\kernel\\nt_handle.rs",
+      "ok": true,
+      "bytes": 1682,
+      "lines": 69,
+      "elapsed_sec": 6.35
+    },
+    {
+      "name": "nt_registry",
+      "output": "src\\kernel\\nt_registry.rs",
+      "ok": true,
+      "bytes": 1387,
+      "lines": 54,
+      "elapsed_sec": 5.36
+    },
+    {
+      "name": "nt_error",
+      "output": "src\\kernel\\nt_error.rs",
+      "ok": true,
+      "bytes": 1054,
+      "lines": 32,
+      "elapsed_sec": 4.23
+    },
+    {
+      "name": "nt_timer",
+      "output": "src\\kernel\\nt_timer.rs",
+      "ok": true,
+      "bytes": 566,
+      "lines": 26,
+      "elapsed_sec": 2.88
+    },
+    {
+      "name": "nt_env",
+      "output": "src\\kernel\\nt_env.rs",
+      "ok": true,
+      "bytes": 627,
+      "lines": 31,
+      "elapsed_sec": 2.85
+    },
+    {
+      "name": "pe_export",
+      "output": "src\\kernel\\pe_export.rs",
+      "ok": true,
+      "bytes": 1074,
+      "lines": 28,
+      "elapsed_sec": 4.72
+    },
+    {
+      "name": "nt_window",
+      "output": "src\\kernel\\nt_window.rs",
+      "ok": true,
+      "bytes": 1720,
+      "lines": 67,
+      "elapsed_sec": 6.19
+    },
+    {
+      "name": "nt_event",
+      "output": "src\\kernel\\nt_event.rs",
+      "ok": true,
+      "bytes": 1192,
+      "lines": 56,
+      "elapsed_sec": 5.62
+    },
+    {
+      "name": "nt_mem",
+      "output": "src\\kernel\\nt_mem.rs",
+      "ok": true,
+      "bytes": 1421,
+      "lines": 60,
+      "elapsed_sec": 5.65
+    }
+  ],
+  "total_elapsed_sec": 50.02
+}

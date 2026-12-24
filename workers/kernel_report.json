@@ -1,0 +1,21 @@
+{
+  "model": "qwen2.5-coder:7b",
+  "tasks": [
+    {
+      "name": "kernel_fb_rs",
+      "output": "src\\kernel\\fb.rs",
+      "ok": true,
+      "bytes": 1654,
+      "lines": 44,
+      "elapsed_sec": 10.02
+    },
+    {
+      "name": "kernel_memory_rs",
+      "output": "src\\kernel\\memory.rs",
+      "ok": true,
+      "bytes": 740,
+      "lines": 25,
+      "elapsed_sec": 3.2
+    }
+  ]
+}

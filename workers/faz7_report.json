@@ -1,0 +1,87 @@
+{
+  "model": "qwen2.5-coder:7b",
+  "milestone": "faz7_10module_hw_win32k",
+  "tasks": [
+    {
+      "name": "ahci",
+      "output": "src\\kernel\\ahci.rs",
+      "ok": true,
+      "bytes": 443,
+      "lines": 22,
+      "elapsed_sec": 5.4
+    },
+    {
+      "name": "ps2_kbd",
+      "output": "src\\kernel\\ps2_kbd.rs",
+      "ok": true,
+      "bytes": 1208,
+      "lines": 43,
+      "elapsed_sec": 5.55
+    },
+    {
+      "name": "ps2_mouse",
+      "output": "src\\kernel\\ps2_mouse.rs",
+      "ok": true,
+      "bytes": 565,
+      "lines": 21,
+      "elapsed_sec": 3.26
+    },
+    {
+      "name": "net_e1000",
+      "output": "src\\kernel\\net_e1000.rs",
+      "ok": true,
+      "bytes": 388,
+      "lines": 14,
+      "elapsed_sec": 2.79
+    },
+    {
+      "name": "ipv4",
+      "output": "src\\kernel\\ipv4.rs",
+      "ok": true,
+      "bytes": 750,
+      "lines": 37,
+      "elapsed_sec": 4.11
+    },
+    {
+      "name": "nt_thread",
+      "output": "src\\kernel\\nt_thread.rs",
+      "ok": true,
+      "bytes": 1822,
+      "lines": 71,
+      "elapsed_sec": 6.27
+    },
+    {
+      "name": "nt_tls",
+      "output": "src\\kernel\\nt_tls.rs",
+      "ok": true,
+      "bytes": 1132,
+      "lines": 51,
+      "elapsed_sec": 4.68
+    },
+    {
+      "name": "nt_module",
+      "output": "src\\kernel\\nt_module.rs",
+      "ok": true,
+      "bytes": 1494,
+      "lines": 59,
+      "elapsed_sec": 5.07
+    },
+    {
+      "name": "nt_clipboard",
+      "output": "src\\kernel\\nt_clipboard.rs",
+      "ok": true,
+      "bytes": 622,
+      "lines": 29,
+      "elapsed_sec": 2.63
+    },
+    {
+      "name": "nt_ini",
+      "output": "src\\kernel\\nt_ini.rs",
+      "ok": true,
+      "bytes": 492,
+      "lines": 15,
+      "elapsed_sec": 1.81
+    }
+  ],
+  "total_elapsed_sec": 41.56
+}

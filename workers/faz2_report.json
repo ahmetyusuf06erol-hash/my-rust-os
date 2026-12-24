@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5-coder:7b",
+  "milestone": "faz2_mouse_pe_loader",
+  "tasks": [
+    {
+      "name": "kernel_pe_loader_rs",
+      "output": "src\\kernel\\pe_loader.rs",
+      "ok": true,
+      "bytes": 2177,
+      "lines": 73,
+      "elapsed_sec": 14.84
+    },
+    {
+      "name": "kernel_mouse_rs",
+      "output": "src\\kernel\\mouse.rs",
+      "ok": true,
+      "bytes": 1524,
+      "lines": 52,
+      "elapsed_sec": 7.65
+    }
+  ]
+}

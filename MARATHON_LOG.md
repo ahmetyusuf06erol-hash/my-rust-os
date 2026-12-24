@@ -1,0 +1,180 @@
+# AuroraOS Local Qwen 3-Hour Marathon Log
+
+- `[03:13:26]` Started 8-wave autonomous marathon (96 modules) on local `qwen2.5-coder:7b`.
+- `[03:13:26]` ### Starting Wave 1 — Win32 Core & NTDLL ABI (12 modules)...
+- `[03:15:07]` Wave 1 — Win32 Core & NTDLL ABI attempt 1 fixing ['k32_console_ext.rs', 'k32_process.rs', 'ntdll_rtl_avl.rs'] locally...
+- `[03:15:34]` Wave 1 — Win32 Core & NTDLL ABI attempt 2 fixing ['ntdll_rtl_avl.rs'] locally...
+- `[03:15:47]` Wave 1 — Win32 Core & NTDLL ABI attempt 3 fixing ['ntdll_rtl_avl.rs'] locally...
+- `[03:15:59]` Wave 1 — Win32 Core & NTDLL ABI attempt 4 fixing ['ntdll_rtl_avl.rs'] locally...
+- `[03:16:12]` Quarantined stubborn file `ntdll_rtl_avl.rs` for review.
+- `[03:16:12]` Finished Wave 1 — Win32 Core & NTDLL ABI in 166.0s (subsystems=12, total=218).
+- `[03:16:12]` ### Starting Wave 2 — Win32 GUI, User32, GDI32 & DirectX (12 modules)...
+- `[03:17:52]` Wave 2 — Win32 GUI, User32, GDI32 & DirectX attempt 1 fixing ['d3d11_pipeline.rs'] locally...
+- `[03:18:05]` Wave 2 — Win32 GUI, User32, GDI32 & DirectX attempt 2 fixing ['d3d11_pipeline.rs'] locally...
+- `[03:18:17]` Wave 2 — Win32 GUI, User32, GDI32 & DirectX attempt 3 fixing ['d3d11_pipeline.rs'] locally...
+- `[03:18:30]` Wave 2 — Win32 GUI, User32, GDI32 & DirectX attempt 4 fixing ['d3d11_pipeline.rs'] locally...
+- `[03:18:43]` Quarantined stubborn file `d3d11_pipeline.rs` for review.
+- `[03:18:43]` Finished Wave 2 — Win32 GUI, User32, GDI32 & DirectX in 150.6s (subsystems=23, total=229).
+- `[03:18:43]` ### Starting Wave 3 — GPU, PCIe, NVIDIA/AMD/Intel & Hardware Bus (12 modules)...
+- `[03:20:04]` Wave 3 — GPU, PCIe, NVIDIA/AMD/Intel & Hardware Bus attempt 1 fixing ['pcie_aer.rs'] locally...
+- `[03:20:17]` Wave 3 — GPU, PCIe, NVIDIA/AMD/Intel & Hardware Bus attempt 2 fixing ['pcie_aer.rs'] locally...
+- `[03:20:30]` Wave 3 — GPU, PCIe, NVIDIA/AMD/Intel & Hardware Bus attempt 3 fixing ['pcie_aer.rs'] locally...
+- `[03:20:42]` Wave 3 — GPU, PCIe, NVIDIA/AMD/Intel & Hardware Bus attempt 4 fixing ['pcie_aer.rs'] locally...
+- `[03:20:55]` Quarantined stubborn file `pcie_aer.rs` for review.
+- `[03:20:55]` Finished Wave 3 — GPU, PCIe, NVIDIA/AMD/Intel & Hardware Bus in 131.9s (subsystems=34, total=240).
+- `[03:20:55]` ### Starting Wave 4 — Storage, Filesystems (NTFS / FAT32 / ExFAT / GPT) (12 modules)...
+- `[03:22:01]` Wave 4 — Storage, Filesystems (NTFS / FAT32 / ExFAT / GPT) attempt 1 fixing ['gpt_parser.rs', 'iso9660_pvd.rs', 'u32_caret.rs', 'u32_wndclass.rs'] locally...
+- `[03:22:32]` Wave 4 — Storage, Filesystems (NTFS / FAT32 / ExFAT / GPT) attempt 2 fixing ['u32_wndclass.rs'] locally...
+- `[03:22:44]` Wave 4 — Storage, Filesystems (NTFS / FAT32 / ExFAT / GPT) attempt 3 fixing ['u32_wndclass.rs'] locally...
+- `[03:22:57]` Wave 4 — Storage, Filesystems (NTFS / FAT32 / ExFAT / GPT) attempt 4 fixing ['u32_wndclass.rs'] locally...
+- `[03:23:09]` Quarantined stubborn file `u32_wndclass.rs` for review.
+- `[03:23:09]` Finished Wave 4 — Storage, Filesystems (NTFS / FAT32 / ExFAT / GPT) in 134.5s (subsystems=45, total=251).
+- `[03:23:09]` ### Starting Wave 5 — Networking Stack (Ethernet / IPv6 / TCP / TLS / HTTP / SMB) (12 modules)...
+- `[03:24:37]` Wave 5 — Networking Stack (Ethernet / IPv6 / TCP / TLS / HTTP / SMB) attempt 1 fixing ['net_smb2.rs'] locally...
+- `[03:24:50]` Wave 5 — Networking Stack (Ethernet / IPv6 / TCP / TLS / HTTP / SMB) attempt 2 fixing ['net_smb2.rs'] locally...
+- `[03:25:03]` Wave 5 — Networking Stack (Ethernet / IPv6 / TCP / TLS / HTTP / SMB) attempt 3 fixing ['net_smb2.rs'] locally...
+- `[03:25:16]` Wave 5 — Networking Stack (Ethernet / IPv6 / TCP / TLS / HTTP / SMB) attempt 4 fixing ['net_smb2.rs'] locally...
+- `[03:25:28]` Quarantined stubborn file `net_smb2.rs` for review.
+- `[03:25:28]` Finished Wave 5 — Networking Stack (Ethernet / IPv6 / TCP / TLS / HTTP / SMB) in 138.9s (subsystems=56, total=262).
+- `[03:25:28]` ### Starting Wave 6 — Security, Crypto, Virtualization & Sandboxing (12 modules)...
+- `[03:26:27]` Wave 6 — Security, Crypto, Virtualization & Sandboxing attempt 1 fixing ['sec_sha256_state.rs'] locally...
+- `[03:26:40]` Wave 6 — Security, Crypto, Virtualization & Sandboxing attempt 2 fixing ['sec_sha256_state.rs'] locally...
+- `[03:26:53]` Wave 6 — Security, Crypto, Virtualization & Sandboxing attempt 3 fixing ['sec_sha256_state.rs'] locally...
+- `[03:27:05]` Wave 6 — Security, Crypto, Virtualization & Sandboxing attempt 4 fixing ['sec_sha256_state.rs'] locally...
+- `[03:27:18]` Quarantined stubborn file `sec_sha256_state.rs` for review.
+- `[03:27:18]` Finished Wave 6 — Security, Crypto, Virtualization & Sandboxing in 109.6s (subsystems=67, total=273).
+- `[03:27:18]` ### Starting Wave 7 — Multimedia, Audio, Input & Game Compatibility (12 modules)...
+- `[03:28:13]` Wave 7 — Multimedia, Audio, Input & Game Compatibility attempt 1 fixing ['inp_keymap_tr.rs'] locally...
+- `[03:28:25]` Wave 7 — Multimedia, Audio, Input & Game Compatibility attempt 2 fixing ['inp_keymap_tr.rs'] locally...
+- `[03:28:38]` Wave 7 — Multimedia, Audio, Input & Game Compatibility attempt 3 fixing ['inp_keymap_tr.rs'] locally...
+- `[03:28:51]` Wave 7 — Multimedia, Audio, Input & Game Compatibility attempt 4 fixing ['inp_keymap_tr.rs'] locally...
+- `[03:29:03]` Quarantined stubborn file `inp_keymap_tr.rs` for review.
+- `[03:29:03]` Finished Wave 7 — Multimedia, Audio, Input & Game Compatibility in 105.5s (subsystems=78, total=284).
+- `[03:29:03]` ### Starting Wave 8 — AuroraOS Desktop Apps, Services & Diagnostics (12 modules)...
+- `[03:30:02]` Wave 8 — AuroraOS Desktop Apps, Services & Diagnostics attempt 1 fixing ['desk_wallpaper.rs'] locally...
+- `[03:30:15]` Wave 8 — AuroraOS Desktop Apps, Services & Diagnostics attempt 2 fixing ['desk_wallpaper.rs'] locally...
+- `[03:30:27]` Wave 8 — AuroraOS Desktop Apps, Services & Diagnostics attempt 3 fixing ['desk_wallpaper.rs'] locally...
+- `[03:30:40]` Wave 8 — AuroraOS Desktop Apps, Services & Diagnostics attempt 4 fixing ['desk_wallpaper.rs'] locally...
+- `[03:30:53]` Quarantined stubborn file `desk_wallpaper.rs` for review.
+- `[03:30:53]` Finished Wave 8 — AuroraOS Desktop Apps, Services & Diagnostics in 109.4s (subsystems=89, total=295).
+- `[03:30:53]` ### Phase 2: Local Qwen Quality Review & Unit-Helper Enrichment Pass
+- `[03:39:43]` MARATHON COMPLETE in 26.3 minutes! Final VDI rebuilt.
+- `[03:40:22]` ## Starting Marathon Part 2 (Waves 9-12: 48 modules + Deep Review)
+- `[03:40:22]` ### Starting Wave 9 — Win32 WinSock2, WinINet & RPC...
+- `[03:41:52]` Quarantined `vulkan_icd.rs`.
+- `[03:41:52]` Finished Wave 9 — Win32 WinSock2, WinINet & RPC in 89.7s (subsystems=100, total=306).
+- `[03:41:52]` ### Starting Wave 10 — Advanced GPU, Raytracing, Compute & Display...
+- `[03:52:13]` Quarantined `sec_aslr.rs`.
+- `[03:52:13]` Quarantined `vfs_inode.rs`.
+- `[03:52:13]` Quarantined `k32_pipe_srv.rs`.
+- `[03:52:13]` Quarantined `sys_crash_dump.rs`.
+- `[03:52:13]` Quarantined `desk_spotlight.rs`.
+- `[03:52:13]` Quarantined `gpu_shader_cache.rs`.
+- `[03:52:13]` Quarantined `sec_audit.rs`.
+- `[03:52:13]` Quarantined `sec_sandbox.rs`.
+- `[03:52:13]` Quarantined `inp_gesture.rs`.
+- `[03:52:13]` Quarantined `ramdisk_fs.rs`.
+- `[03:52:13]` Quarantined `ntdll_rtl_str.rs`.
+- `[03:52:13]` Quarantined `sys_update.rs`.
+- `[03:52:13]` Quarantined `usb_hid_kbd.rs`.
+- `[03:52:13]` Quarantined `virt_vmx.rs`.
+- `[03:52:13]` Quarantined `amd_sdma_ring.rs`.
+- `[03:52:13]` Quarantined `aud_wav_hdr.rs`.
+- `[03:52:13]` Quarantined `crypt_pbkdf.rs`.
+- `[03:52:13]` Quarantined `d3d12_heap.rs`.
+- `[03:52:13]` Quarantined `desk_workspace.rs`.
+- `[03:52:13]` Quarantined `diag_boot_log.rs`.
+- `[03:52:13]` Quarantined `dxgi_adapter.rs`.
+- `[03:52:13]` Quarantined `img_tga.rs`.
+- `[03:52:13]` Quarantined `iso9660_pvd.rs`.
+- `[03:52:13]` Quarantined `k32_file_io.rs`.
+- `[03:52:13]` Quarantined `k32_mem_map.rs`.
+- `[03:52:13]` Quarantined `k32_time_ext.rs`.
+- `[03:52:13]` Quarantined `net_dns_cache.rs`.
+- `[03:52:13]` Quarantined `net_ipv6.rs`.
+- `[03:52:13]` Quarantined `net_nat.rs`.
+- `[03:52:13]` Quarantined `net_ntp.rs`.
+- `[03:52:13]` Quarantined `ntdll_ldr.rs`.
+- `[03:52:13]` Quarantined `ntdll_rtl_list.rs`.
+- `[03:52:13]` Quarantined `sec_cert_x509.rs`.
+- `[03:52:13]` Quarantined `sec_uac.rs`.
+- `[03:52:13]` Quarantined `u32_caret.rs`.
+- `[03:52:13]` Quarantined `u32_menu.rs`.
+- `[03:52:13]` Quarantined `u32_msg_loop.rs`.
+- `[03:52:13]` Quarantined `usb_msc.rs`.
+- `[03:52:13]` Quarantined `vfs_journal.rs`.
+- `[03:52:13]` Quarantined `win32_env_expand.rs`.
+- `[03:52:13]` Quarantined `win32_path_norm.rs`.
+- `[03:52:13]` Quarantined `k32_console_ext.rs`.
+- `[03:52:13]` Quarantined `desk_dock_anim.rs`.
+- `[03:52:13]` Quarantined `desk_tiling.rs`.
+- `[03:52:13]` Quarantined `gdi_surface.rs`.
+- `[03:52:13]` Quarantined `gpt_parser.rs`.
+- `[03:52:13]` Quarantined `k32_process.rs`.
+- `[03:52:13]` Quarantined `k32_thread_pool.rs`.
+- `[03:52:13]` Quarantined `net_eth.rs`.
+- `[03:52:13]` Quarantined `net_firewall.rs`.
+- `[03:52:13]` Quarantined `net_qos.rs`.
+- `[03:52:13]` Quarantined `net_tcp_cong.rs`.
+- `[03:52:13]` Quarantined `sec_chacha.rs`.
+- `[03:52:13]` Quarantined `sec_keyring.rs`.
+- `[03:52:13]` Quarantined `vfs_mount.rs`.
+- `[03:52:13]` Quarantined `win32_locale_fmt.rs`.
+- `[03:52:13]` Quarantined `wininet_url.rs`.
+- `[03:52:13]` Quarantined `ws2_addr.rs`.
+- `[03:52:13]` Quarantined `acpi_hpet.rs`.
+- `[03:52:13]` Quarantined `blk_partition.rs`.
+- `[03:52:13]` Quarantined `desk_alt_tab.rs`.
+- `[03:52:13]` Quarantined `font_ttf_hdr.rs`.
+- `[03:52:13]` Quarantined `gpu_texture_mip.rs`.
+- `[03:52:13]` Quarantined `intel_guc_ctb.rs`.
+- `[03:52:13]` Quarantined `mbr_parser.rs`.
+- `[03:52:13]` Quarantined `net_route.rs`.
+- `[03:52:13]` Quarantined `ntfs_mft.rs`.
+- `[03:52:13]` Quarantined `sec_hmac_tag.rs`.
+- `[03:52:13]` Quarantined `u32_scroll.rs`.
+- `[03:52:13]` Quarantined `ui_layout_flex.rs`.
+- `[03:52:14]` Finished Wave 10 — Advanced GPU, Raytracing, Compute & Display in 621.9s (subsystems=111, total=317).
+- `[03:52:14]` ### Starting Wave 11 — Kernel Scheduler, SMP, NUMA & Real-Time...
+- `[03:54:36]` Quarantined `watchdog_wd.rs`.
+- `[03:54:36]` Quarantined `sched_mlfq.rs`.
+- `[03:54:36]` Quarantined `mm_cow.rs`.
+- `[03:54:36]` Quarantined `irq_stats.rs`.
+- `[03:54:36]` Quarantined `mm_tlb_batch.rs`.
+- `[03:54:36]` Quarantined `numa_node.rs`.
+- `[03:54:36]` Quarantined `sched_rt.rs`.
+- `[03:54:36]` Finished Wave 11 — Kernel Scheduler, SMP, NUMA & Real-Time in 142.4s (subsystems=53, total=259).
+- `[03:54:36]` ### Starting Wave 12 — AuroraOS Apps, Media, Productivity & UX...
+- `[03:57:56]` Quarantined `app_zip_hdr.rs`.
+- `[03:57:56]` Quarantined `app_browser_tab.rs`.
+- `[03:57:56]` Quarantined `app_hex_view.rs`.
+- `[03:57:56]` Quarantined `app_pdf_meta.rs`.
+- `[03:57:56]` Quarantined `app_tar_hdr.rs`.
+- `[03:57:56]` Finished Wave 12 — AuroraOS Apps, Media, Productivity & UX in 200.0s (subsystems=58, total=264).
+- `[04:03:30]` MARATHON PART 2 COMPLETE in 23.1 min! Final VDI rebuilt.
+- `[04:03:50]` ## Rescue & Verification Pass: Restored 91 files -> 144 subsystem modules (350 total!).
+- `[04:03:50]` Round 1: Fixing 1 real error file(s): ['d3d11_pipeline.rs']
+- `[04:04:12]` Round 2: Fixing 1 real error file(s): ['d3d11_pipeline.rs']
+- `[04:04:25]` Round 3: Fixing 1 real error file(s): ['d3d11_pipeline.rs']
+- `[04:04:38]` Round 4: Fixing 1 real error file(s): ['d3d11_pipeline.rs']
+- `[04:04:51]` Round 5: Fixing 1 real error file(s): ['d3d11_pipeline.rs']
+- `[04:05:04]` Round 6: Fixing 1 real error file(s): ['d3d11_pipeline.rs']
+- `[04:05:17]` Truly quarantined `d3d11_pipeline.rs` after 6 rounds.
+- `[04:05:17]` Rescue pass finished in 86.9s.
+- `[04:16:29]` ## Starting 3-Hour Marathon v3 (Quarantine Repair + Waves 13-18: Chrome/Steam/AI-Agents/TPM/Shell)
+- `[04:16:29]` ### Phase 1: Repairing 73 quarantined files individually...
+- `[04:42:41]` Phase 1 complete: Repaired 2/73 files! Active subsystems=73 (total=279).
+- `[04:42:42]` ### Starting Wave 13 — Chrome / Chromium / Electron Compatibility (10 modules)...
+- `[04:43:45]` Finished Wave 13 — Chrome / Chromium / Electron Compatibility: 8/10 verified in 62.2s (total=287, VDI updated).
+- `[04:43:45]` ### Starting Wave 14 — Steam / PC Gaming / DirectX 12 / Vulkan (10 modules)...
+- `[04:45:19]` Finished Wave 14 — Steam / PC Gaming / DirectX 12 / Vulkan: 6/10 verified in 94.1s (total=293, VDI updated).
+- `[04:45:19]` ### Starting Wave 15 — Native AI Agent Runtime & Local LLM Inference (10 modules)...
+- `[04:45:50]` Finished Wave 15 — Native AI Agent Runtime & Local LLM Inference: 10/10 verified in 31.4s (total=303, VDI updated).
+- `[04:45:50]` ### Starting Wave 16 — TPM 2.0, Secure Boot, WDM/KMDF & GPU Compute (10 modules)...
+- `[04:46:28]` Finished Wave 16 — TPM 2.0, Secure Boot, WDM/KMDF & GPU Compute: 9/10 verified in 38.0s (total=312, VDI updated).
+- `[04:46:28]` ### Starting Wave 17 — Full AuroraOS Hybrid Desktop Shell UX (10 modules)...
+- `[04:47:49]` Finished Wave 17 — Full AuroraOS Hybrid Desktop Shell UX: 8/10 verified in 80.7s (total=320, VDI updated).
+- `[04:47:49]` ### Starting Wave 18 — Self-Verification Suites & System Health (10 modules)...
+- `[04:48:46]` Finished Wave 18 — Self-Verification Suites & System Health: 8/10 verified in 57.1s (total=328, VDI updated).
+- `[04:48:46]` ### Phase 3: Deep Quality, Doc-Comments & Zero-Warning Pass
+- `[04:58:08]` MARATHON v3 COMPLETE in 41.7 min! Active total=328 modules, enriched=106, final VDI built.

@@ -1,0 +1,22 @@
+{
+  "model": "qwen2.5-coder:7b",
+  "milestone": "faz1_win32_pe",
+  "tasks": [
+    {
+      "name": "kernel_pe_rs",
+      "output": "src\\kernel\\pe.rs",
+      "ok": true,
+      "bytes": 1995,
+      "lines": 53,
+      "elapsed_sec": 12.98
+    },
+    {
+      "name": "kernel_win32_rs",
+      "output": "src\\kernel\\win32.rs",
+      "ok": true,
+      "bytes": 1394,
+      "lines": 34,
+      "elapsed_sec": 10.16
+    }
+  ]
+}

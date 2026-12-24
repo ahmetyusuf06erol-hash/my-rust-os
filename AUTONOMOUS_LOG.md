@@ -1,0 +1,34 @@
+# AuroraOS 2.3 Autonomous Local Qwen Log
+
+- `[08:30:37]` Starting 30-module autonomous build on local `qwen2.5-coder:7b` (0 cloud tokens).
+- `[08:30:49]` [01/30] Verified `ux_paint_grid.rs` (0 errors)
+- `[08:30:51]` [02/30] Verified `ux_audio_viz.rs` (0 errors)
+- `[08:30:56]` [03/30] Verified `ux_cal_grid.rs` (0 errors)
+- `[08:31:02]` [04/30] Verified `ux_file_op.rs` (0 errors)
+- `[08:31:05]` [05/30] Verified `ux_term_tabs.rs` (0 errors)
+- `[08:31:12]` [06/30] Verified `ux_aero_snap.rs` (0 errors)
+- `[08:31:15]` [07/30] Verified `ux_lock_pin.rs` (0 errors)
+- `[08:31:47]` [08/30] Quarantined `ux_quick_panel.rs`
+- `[08:31:50]` [09/30] Verified `ux_notif_list.rs` (0 errors)
+- `[08:32:09]` [10/30] Verified `ux_vdesk_mgr.rs` (0 errors)
+- `[08:32:12]` [11/30] Verified `win32_crypt_rng.rs` (0 errors)
+- `[08:32:15]` [12/30] Verified `win32_reg_hive.rs` (0 errors)
+- `[08:32:25]` [13/30] Verified `win32_pipe_cli.rs` (0 errors)
+- `[08:32:33]` [14/30] Verified `win32_con_color.rs` (0 errors)
+- `[08:32:45]` [15/30] Verified `win32_wnd_style.rs` (0 errors)
+- `[08:32:47]` [16/30] Verified `steam_ach_store.rs` (0 errors)
+- `[08:32:50]` [17/30] Verified `dx12_fence_sync.rs` (0 errors)
+- `[08:32:58]` [18/30] Verified `vk_cmd_pool.rs` (0 errors)
+- `[08:33:00]` [19/30] Verified `chr_cookie_jar.rs` (0 errors)
+- `[08:33:30]` [20/30] Quarantined `chr_net_cache.rs`
+- `[08:33:32]` [21/30] Verified `ai_embed_dot.rs` (0 errors)
+- `[08:33:33]` [22/30] Verified `ai_softmax_q16.rs` (0 errors)
+- `[08:33:58]` [23/30] Quarantined `ai_rag_index.rs`
+- `[08:34:10]` [24/30] Verified `ai_agent_plan.rs` (0 errors)
+- `[08:34:29]` [25/30] Quarantined `ai_mcp_tools.rs`
+- `[08:34:30]` [26/30] Verified `drv_nvme_io.rs` (0 errors)
+- `[08:34:35]` [27/30] Verified `drv_xhci_ring.rs` (0 errors)
+- `[08:34:39]` [28/30] Verified `drv_e1000_tx.rs` (0 errors)
+- `[08:34:41]` [29/30] Verified `drv_hda_stream.rs` (0 errors)
+- `[08:34:43]` [30/30] Verified `drv_gpu_vblank.rs` (0 errors)
+- `[08:34:45]` Final Release Build: PASSED | Active total=391 modules | Verified=26/30 in 248.7s.

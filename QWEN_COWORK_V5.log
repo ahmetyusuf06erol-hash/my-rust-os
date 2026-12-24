@@ -1,0 +1,10 @@
+=== qwen2.5-coder:14b-instruct-q3_K_M Live Benchmark (11.2 tok/s) ===
+```rust
+#![allow(dead_code)]
+
+pub const fn align_up_4k(addr: u64) -> u64 {
+    let page_size = 4096;
+    let aligned_addr = addr + (page_size - (addr % page_size)) % page_size;
+    aligned_addr
+}
+```

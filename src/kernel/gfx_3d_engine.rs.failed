@@ -1,0 +1,60 @@
+#![allow(dead_code)]
+#![allow(dead_code)]
+
+pub const CUBE_EDGES: [(usize, usize); 12] = [
+    (0, 1), (1, 2), (2, 3), (3, 0),
+    (4, 5), (5, 6), (6, 7), (7, 4),
+    (0, 4), (1, 5), (2, 6), (3, 7),
+];
+
+pub fn tri_sin(a: i32) -> i32 {
+    let t = a.rem_euclid(256);
+    if t < 64 {
+        t * 4
+    } else if t < 192 {
+        256 - (t - 64) * 4
+    } else {
+        -256 + (t - 192) * 4
+    }
+}
+
+pub fn tri_cos(a: i32) -> i32 {
+    tri_sin(a + 64)
+}
+
+pub fn project_spinning_cube(cx: i32, cy: i32, scale: i32, tick: u32) -> [(i32, i32); 8] {
+    let ax = (tick * 2) as i32;
+    let ay = (tick * 3) as i32;
+    let cube = [
+        -64, -64, -64,
+        +64, -64, -64,
+        +64, +64, -64,
+        -64, +64, -64,
+        -64, -64, +64,
+        +64, -64, +64,
+        +64, +64, +64,
+        -64, +64, +64,
+    ];
+
+    let mut projected = [(0, 0); 8];
+    for (i, &vertex) in cube.chunks(3).enumerate() {
+        let x = vertex[0];
+        let y = vertex[1];
+        let z = vertex[2];
+        let rx = x * tri_cos(ay) + y * tri_sin(ay);
+        let ry = -x * tri_sin(ay) + y * tri_cos(ay);
+        let rz = z * tri_cos(ax) - ry * tri_sin(ax);
+        projected[i] = (
+            cx + (rx * scale) / (rz + 260).max(60),
+            cy + (ry * scale) / (rz + 260).max(60),
+        );
+    }
+    projected
+}
+
+pub fn plasma_rgb(x: usize, y: usize, tick: u32) -> u32 {
+    let r = ((tri_sin((x as i32 + y as i32 + tick as i32) * 4) + 256) / 2) as u32 & 0xFF;
+    let g = ((tri_sin((x as i32 + y as i32 + tick as i32 * 2) * 4) + 256) / 2) as u32 & 0xFF;
+    let b = ((tri_sin((x as i32 + y as i32 + tick as i32 * 3) * 4) + 256) / 2) as u32 & 0xFF;
+    (r << 16) | (g << 8) | b
+}

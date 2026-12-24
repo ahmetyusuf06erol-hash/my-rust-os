@@ -1,0 +1,55 @@
+{
+  "model": "qwen2.5-coder:7b",
+  "milestone": "faz4_6module_sprint",
+  "tasks": [
+    {
+      "name": "kernel_gdt_rs",
+      "output": "src\\kernel\\gdt.rs",
+      "ok": true,
+      "bytes": 767,
+      "lines": 30,
+      "elapsed_sec": 7.47
+    },
+    {
+      "name": "kernel_idt_rs",
+      "output": "src\\kernel\\idt.rs",
+      "ok": true,
+      "bytes": 1169,
+      "lines": 48,
+      "elapsed_sec": 5.18
+    },
+    {
+      "name": "kernel_paging_rs",
+      "output": "src\\kernel\\paging.rs",
+      "ok": true,
+      "bytes": 739,
+      "lines": 30,
+      "elapsed_sec": 4.34
+    },
+    {
+      "name": "kernel_syscall_rs",
+      "output": "src\\kernel\\syscall.rs",
+      "ok": true,
+      "bytes": 1103,
+      "lines": 39,
+      "elapsed_sec": 5.01
+    },
+    {
+      "name": "kernel_scheduler_rs",
+      "output": "src\\kernel\\scheduler.rs",
+      "ok": true,
+      "bytes": 1465,
+      "lines": 59,
+      "elapsed_sec": 5.67
+    },
+    {
+      "name": "kernel_vfs_rs",
+      "output": "src\\kernel\\vfs.rs",
+      "ok": true,
+      "bytes": 1187,
+      "lines": 49,
+      "elapsed_sec": 4.44
+    }
+  ],
+  "total_elapsed_sec": 32.11
+}

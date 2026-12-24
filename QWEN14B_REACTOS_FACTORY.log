@@ -1,0 +1,78 @@
+Starting Local qwen2.5-coder:14b-instruct-q3_K_M ReactOS-0.4.16 Factory...
+=== STEP 1: Extracting real ReactOS-0.4.16-i386 INF PnP DB & Media Wallpapers ===
+  Converted ReactOS image Borealis Dark.jpg -> ros_media_1.rgb (81840 B)
+  Converted ReactOS image Polarlicht.jpg -> ros_media_2.rgb (81840 B)
+  Generated reactos_inf_db.rs with 64 real ReactOS .INF hardware rules!
+After Step 1 cargo check: ok=True
+
+--- [Qwen 14B] Generating src/kernel/pe_imports_real.rs ---
+  [Attempt 2] Fixing rustc errors via local Qwen 14B...
+  [Attempt 3] Fixing rustc errors via local Qwen 14B...
+  [QUARANTINE] src/kernel/pe_imports_real.rs failed after 3 attempts:
+    Checking my-rust-os v0.1.0 (C:\Users\Ahmet\.gemini\antigravity\scratch\my-rust-os)
+error: this file contains an unclosed delimiter
+   --> src\kernel\pe_imports_real.rs:111:62
+    |
+ 83 | fn rva_to_offset(pe: &[u8], rva: u32) -> Option<usize> {
+    |                                                        - unclosed delimiter
+...
+100 |     for i in 0..num_sections {
+    |                              - unclosed delimiter
+...
+111 |         if rva >= virt_addr && rva < virt_addr + virt_size {
+    |                                                            -^
+    |                                                            |
+    |                                                            unclosed delimiter
+
+error: could not compile `my-rust-os` (bin "my-rust-os") due to 1 previous error
+
+
+=== Fast Streaming qwen2.5-coder:14b-instruct-q3_K_M Run (10 ReactOS Subsystems) ===
+--- [Qwen 14B] Generating src/kernel/gfx_3d_engine.rs ---
+  [Attempt 2] Auto-fixing via Qwen 14B...
+  [Attempt 3] Auto-fixing via Qwen 14B...
+  [SKIP] src/kernel/gfx_3d_engine.rs failed:
+er}]` cannot be known at compilation time
+  --> src\kernel\gfx_3d_engine.rs:40:14
+   |
+40 |     for (i, &vertex) in cube.chunks(3).enumerate() {
+   |              ^^^^^^ doesn't have a size known at compile-time
+   |
+   = help: the trait `Sized` is not implemented for `[{integer}]`
+   = note: all local variables must have a statically known size
+
+For more information about this error, try `rustc --explain E0277`.
+error: could not compile `my-rust-os` (bin "my-rust-os") due to 13 previous errors
+
+--- [Qwen 14B] Generating src/drivers/ntoskrnl_abi.rs ---
+  [PASS] src/drivers/ntoskrnl_abi.rs (44.0s, attempts=1)
+--- [Qwen 14B] Generating src/userspace/app_browser.rs ---
+  [Attempt 2] Auto-fixing via Qwen 14B...
+  [Attempt 3] Auto-fixing via Qwen 14B...
+  [SKIP] src/userspace/app_browser.rs failed:
+t\.gemini\antigravity\scratch\my-rust-os)
+error[E0766]: unterminated double quote byte string
+  --> src\userspace\app_browser.rs:16:20
+   |
+16 | ... *b"aurora://home\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\...\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^...^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+For more information about this error, try `rustc --explain E0766`.
+error: could not compile `my-rust-os` (bin "my-rust-os") due to 1 previous error
+
+--- [Qwen 14B] Generating src/userspace/app_mediaplayer.rs ---
+  [PASS] src/userspace/app_mediaplayer.rs (31.7s, attempts=1)
+--- [Qwen 14B] Generating src/userspace/app_search_ui.rs ---
+  [PASS] src/userspace/app_search_ui.rs (25.2s, attempts=1)
+--- [Qwen 14B] Generating src/kernel/ros_gdi_blt.rs ---
+  [Attempt 2] Auto-fixing via Qwen 14B...
+  [PASS] src/kernel/ros_gdi_blt.rs (98.5s, attempts=2)
+--- [Qwen 14B] Generating src/kernel/ros_winmm_mixer.rs ---
+  [PASS] src/kernel/ros_winmm_mixer.rs (47.7s, attempts=1)
+--- [Qwen 14B] Generating src/drivers/ros_pnp_tree.rs ---
+  [PASS] src/drivers/ros_pnp_tree.rs (41.5s, attempts=1)
+--- [Qwen 14B] Generating src/kernel/ros_http_parser.rs ---
+  [PASS] src/kernel/ros_http_parser.rs (26.3s, attempts=1)
+--- [Qwen 14B] Generating src/kernel/ros_cpl_registry.rs ---
+  [PASS] src/kernel/ros_cpl_registry.rs (29.9s, attempts=1)
+=== COMPLETED: 8/10 Qwen-14B modules verified in 935.5s ===

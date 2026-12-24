@@ -1,0 +1,22 @@
+# AuroraOS 2.2 Workday Local AI Log
+
+- `[08:24:43]` Started controlled Workday Daemon (16 UI+Win32+AI+GPU tasks + verification).
+- `[08:24:59]` Verified `ui_window_snap_anim.rs` (0 errors)
+- `[08:25:02]` Verified `ui_tab_bar.rs` (0 errors)
+- `[08:25:03]` Verified `ui_progress_ring.rs` (0 errors)
+- `[08:25:32]` Quarantined `ui_color_picker.rs` after 3 attempts
+- `[08:25:55]` Quarantined `ui_toast_stack.rs` after 3 attempts
+- `[08:25:57]` Verified `ui_keyboard_nav.rs` (0 errors)
+- `[08:26:17]` Quarantined `win32_kernelbase.rs` after 3 attempts
+- `[08:26:40]` Quarantined `win32_ntdll_heap.rs` after 3 attempts
+- `[08:26:42]` Verified `win32_user32_msg.rs` (0 errors)
+- `[08:26:44]` Verified `win32_dwm_api.rs` (0 errors)
+- `[08:27:02]` Quarantined `ai_agent_memory.rs` after 3 attempts
+- `[08:27:03]` Verified `ai_tool_schema.rs` (0 errors)
+- `[08:27:15]` Verified `ai_stream_chunk.rs` (0 errors)
+- `[08:27:48]` Quarantined `gpu_frame_graph.rs` after 3 attempts
+- `[08:27:56]` Quarantined `gpu_hdr_tonemap.rs` after 3 attempts
+- `[08:28:07]` Quarantined `drv_usb_mouse_hid.rs` after 3 attempts
+- `[08:28:08]` Release build PASSED (subsystems=135, total=355). Running host unit tests...
+- `[08:28:09]` Host unit tests: ``
+- `[08:28:09]` Workday batch finished: 8/16 verified in 206.0s.

@@ -1,0 +1,87 @@
+{
+  "model": "qwen2.5-coder:7b",
+  "milestone": "faz6_10module_hw_wow64",
+  "tasks": [
+    {
+      "name": "pci",
+      "output": "src\\kernel\\pci.rs",
+      "ok": true,
+      "bytes": 1239,
+      "lines": 42,
+      "elapsed_sec": 8.86
+    },
+    {
+      "name": "rtc",
+      "output": "src\\kernel\\rtc.rs",
+      "ok": true,
+      "bytes": 1663,
+      "lines": 43,
+      "elapsed_sec": 9.36
+    },
+    {
+      "name": "pit",
+      "output": "src\\kernel\\pit.rs",
+      "ok": true,
+      "bytes": 512,
+      "lines": 29,
+      "elapsed_sec": 2.63
+    },
+    {
+      "name": "acpi",
+      "output": "src\\kernel\\acpi.rs",
+      "ok": true,
+      "bytes": 705,
+      "lines": 35,
+      "elapsed_sec": 3.7
+    },
+    {
+      "name": "apic",
+      "output": "src\\kernel\\apic.rs",
+      "ok": true,
+      "bytes": 626,
+      "lines": 26,
+      "elapsed_sec": 3.41
+    },
+    {
+      "name": "wow64",
+      "output": "src\\kernel\\wow64.rs",
+      "ok": true,
+      "bytes": 762,
+      "lines": 38,
+      "elapsed_sec": 4.3
+    },
+    {
+      "name": "nt_heap",
+      "output": "src\\kernel\\nt_heap.rs",
+      "ok": true,
+      "bytes": 1174,
+      "lines": 49,
+      "elapsed_sec": 4.41
+    },
+    {
+      "name": "nt_sync",
+      "output": "src\\kernel\\nt_sync.rs",
+      "ok": true,
+      "bytes": 940,
+      "lines": 40,
+      "elapsed_sec": 3.22
+    },
+    {
+      "name": "nt_file",
+      "output": "src\\kernel\\nt_file.rs",
+      "ok": true,
+      "bytes": 1526,
+      "lines": 61,
+      "elapsed_sec": 5.37
+    },
+    {
+      "name": "nt_gdi",
+      "output": "src\\kernel\\nt_gdi.rs",
+      "ok": true,
+      "bytes": 734,
+      "lines": 33,
+      "elapsed_sec": 3.88
+    }
+  ],
+  "total_elapsed_sec": 49.13
+}
